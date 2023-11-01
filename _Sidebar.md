@@ -4,8 +4,7 @@
 
 * [**Home**](https://github.com/ElectronicCats/CayenneLPP/wiki)
 
-* [**CayenneLPP
-**](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP)
+* [**CayenneLPP**](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP)
   * [What is CayenneLPP?](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#what-is-cayennelpp)
   * [How does it work?](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#how-does-it-work)
   * [Payload structure](https://github.com/ElectronicCats/CayenneLPP/wiki/1.-CayenneLPP#payload-structure)
