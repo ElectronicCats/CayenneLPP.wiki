@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/bdd498fb-4fd3-4fa7-90fb-7ee7b3e2bcfe" width=200>
+	<img src="https://github.com/ElectronicCats/CayenneLPP/assets/107638696/bdd498fb-4fd3-4fa7-90fb-7ee7b3e2bcfe" width=100>
 </p>
 
 * [Home](https://github.com/ElectronicCats/CayenneLPP/wiki)
